@@ -14,8 +14,8 @@ points_list = [
 
     # Add more points here
 
-    # [ 48.8584, 2.2945, "Eiffel Tower" ],
-    # [ 53.7956, -1.5480, "Leeds Train Station" ],
+    [ 48.8584, 2.2945, "Eiffel Tower" ],
+    [ 53.7956, -1.5480, "Leeds Train Station" ],
 ]
 
 def get_points():
