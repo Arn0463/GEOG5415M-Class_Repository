@@ -13,9 +13,10 @@ points_list = [
     [  53.840032, -1.6432286, "Nick's neighbourhood" ],
 
     # Add more points here
-
     [ 53.95526725873658, -1.078316897953191, "York Castle Museum" ],
     [ 37.851632607772046, 15.28588276276153, "Amazing holiday" ],
+    [ 48.8584, 2.2945, "Eiffel Tower" ],
+    [ 53.7956, -1.5480, "Leeds Train Station" ],
 ]
 
 def get_points():
