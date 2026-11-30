@@ -14,8 +14,8 @@ points_list = [
 
     # Add more points here
 
-    # [ latitude, longitude, "description" ],
-    # [ latitude, longitude, "description" ],
+    [ 53.95526725873658, -1.078316897953191, "York Castle Museum" ],
+    [ 37.851632607772046, 15.28588276276153, "Amazing holiday" ],
 ]
 
 def get_points():
