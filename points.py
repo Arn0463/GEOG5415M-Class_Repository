@@ -14,8 +14,8 @@ points_list = [
 
     # Add more points here
 
-    # [ latitude, longitude, "description" ],
-    # [ latitude, longitude, "description" ],
+     [ 53.792125572338215, -1.539759638196141, "The Tetley" ],
+     [ 53.80010498914858, -1.5406602241317697, "The Grand Theatre & Opera House" ],
 ]
 
 def get_points():
